@@ -10,3 +10,4 @@ for result in results:
 
 print(f"số case PASS: {passed}")
 print (f"số case FAIL: {failed}")
+print(f"tổng số case: {len(results)}")
