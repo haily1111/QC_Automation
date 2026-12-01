@@ -1,4 +1,4 @@
-results = ["PASS", "FAIL", "PASS", "SKIP", "FAIL"]
+results = ["PASS", "FAIL", "PASS", "PASS", "FAIL"]
 passed = 0
 
 for result in results:
