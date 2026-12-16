@@ -11,7 +11,7 @@ def create_character(name, strength, intelligence, charisma):
     if ' ' in name:
         return 'The character name should not contain spaces'
     
-      # Mục 4: Kiểm tra các chỉ số
+      #  Kiểm tra các chỉ số
     stats = [strength, intelligence, charisma]
     for stat in stats:
         if isinstance(stat, bool) or not isinstance(stat, int):
@@ -24,7 +24,7 @@ def create_character(name, strength, intelligence, charisma):
             return 'All stats should be no more than 4'
     if sum(stats) !=7:
             return 'The character should start with 7 points'
-     # Mục 5: Tạo chuỗi 4 dòng trả về (tổng 10 chấm mỗi dòng)
+     # Tạo chuỗi 4 dòng trả về (tổng 10 chấm mỗi dòng)
     
     str_line = f'STR {full_dot * strength}{empty_dot * (10 - strength)}'
     int_line = f'INT {full_dot * intelligence}{empty_dot * (10 - intelligence)}'
