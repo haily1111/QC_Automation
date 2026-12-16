@@ -27,3 +27,27 @@ print(f"Cleaned email: '{clean_email}'")
 name_badge = clean_name.upper()
 print(f'Name badge: {name_badge}')
 
+job_title = 'sOFTWARE ENGINEER'
+clean_title = job_title.capitalize()
+print(f'Job title: {clean_title}')
+
+at_pos = clean_email.find('@')
+email_user = clean_email[:at_pos]
+
+print(f'Email: {clean_email}')
+print(f'Username: {email_user}')
+
+display_name = email_user.replace('.', ' ').title()
+print(f'Display name: {display_name}')
+
+phone = '123-456-7890'
+phone_clean = phone.replace('-', '')
+print(f'Phone with dashes: {phone}')
+print(f'Phone without dashes: {phone_clean}')
+
+full_address = '123 Main Street, Springfield, IL'
+address_parts = full_address.split(', ')
+print(f'Address parts: {address_parts}')
+
+rejoined = ' | '.join(address_parts)
+print(f'Rejoined: {rejoined}')
